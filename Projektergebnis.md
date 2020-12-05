@@ -1,0 +1,1 @@
+[Getting Started](/HannesGitH/SWP_Telematik/wiki/getting_started)
