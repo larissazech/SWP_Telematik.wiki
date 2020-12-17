@@ -1,1 +1,11 @@
-Hier wird unser Fortschritt zu sehen sein :)
+# Willkommen
+
+## An die Betreuenden und andere Interessierte:
+### Fortschritt
+Für den momentanen Fortschritt bzw. Plan einfach [hier](https://github.com/HannesGitH/SWP_Telematik/projects/1) vorbeischauen
+### Ergebnis
+Das Endgültige Ergebnis wird [hier](https://github.com/HannesGitH/SWP_Telematik/wiki/Projektergebnis) zu sehen sein.
+
+## An die Nachfolgenden:
+### Getting Started
+Eine Anleitung, wie ihr euch in das Projekt einarbeitet und mit dem Weitermachen anfangen könnt, findet ihr [hier](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started).
