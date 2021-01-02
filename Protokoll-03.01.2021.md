@@ -10,3 +10,4 @@ ToDo:
 - Wir müssen uns entscheiden, wie wir Verbindung zum Internet herstellen wollen (zstl. Hardware (W5x00 Chip), USB-C?). Allgmein stellt diese Aufgabe gerade den größten Aufwand dar und sollte priorisiert behandelt werden.
 - Auch ohne Hardware arbeiten wir zurzeit daran FreeRTOS+TCP zu importieren. Wir erwarten nicht, dass das Projekt läuft, wir besitzen auch offensichtlich noch nicht die Möglichkeit eine solche Verbindung aufzunbauen. Trotzdem sollte das Projekt mit den entsprechenden Definitionen kompilieren.
 - Eine Überlegung ist aktuell anstelle des mit dem vom [offiziellen Repo von ST](https://github.com/STMicroelectronics/STM32CubeL5) mitgeliefertem FreeRTOS eines per Hand zu importieren/integrieren
+    - welche Rolle spielt dabei CMSIS?
