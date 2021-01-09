@@ -11,5 +11,3 @@
      - Mit zstl. HW einen Webserver auf dem Board zum Laufen bringen
        - Hier kann man auf FreeRTOS und Implementierungen vom STM32CubeL5-Paket zurückgreifen
        - Einzige Idee, die nichts mit dem Ausnutzen einer Sicherheitslücke zu tun hat, daher muss hier überlegt werden, wie dieser Ansatz mit TrustZone genau genutzt werden soll. Ferner muss dann überlegt werden, wie man den Demonstrator hier benutzt
-
-/*Zu den einzelnen Punkten sollte bis Dienstag Unterpunkte erstellt werden um die Idee genauer zu beschreiben*/
