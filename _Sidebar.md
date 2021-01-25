@@ -3,9 +3,9 @@
 ### [Home](/HannesGitH/SWP_Telematik/wiki)
 
 ### Help
-#### [Startup](/HannesGitH/SWP_Telematik/wiki/getting_started)
-#### [TroubleShoot](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F)
+- [Startup](/HannesGitH/SWP_Telematik/wiki/getting_started)
+- [TroubleShoot](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F)
 
 ### Doku
-#### [Ergebnis](/HannesGitH/SWP_Telematik/wiki/Projektergebnis)
-#### [Der Weg dahin](/HannesGitH/SWP_Telematik/wiki/Der_Weg_ist_das_Ziel)
+- [Ergebnis](/HannesGitH/SWP_Telematik/wiki/Projektergebnis)
+- [Der Weg dahin](/HannesGitH/SWP_Telematik/wiki/Der_Weg_ist_das_Ziel)
