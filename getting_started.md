@@ -4,7 +4,7 @@
 - [erstes Ausführen](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#erstes-ausf%C3%BChren)
 
 ## Benötigte Hard-/ Software
-#### Dringend
+### Dringend
 ##### Hard
 - Nucleo L552ze-q (theoretisch erweiterbar auf alle Boards mit TrustZone)
 - micro-USB Datenkabel
@@ -12,11 +12,18 @@
 ##### Soft
 - [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)
 - git 
-#### Optional
-##### Hard
-- 
-##### Soft
-- 
+### Optional
+##### Hard (zur verwendung von LED-Streifen)
+- RGB-LED-Streifen (non Addressable, common plus), 12v (maximal 8m)
+- Entsprechendes Netzteil (12v DC, >6A)
+- LED-Controller auf Basis des P9813: [hier](https://www.aliexpress.com/item/32830690283.html?spm=a2g0s.9042311.0.0.27424c4d2ZuiRu)
+    - <sub><sup>Andere Controller basierend auf dem P9813 gehen natürlich auch, dann muss allerdings auf entsprechende Spannung und Stromstärke der LEDS und des Netzteils geachtet werden.</sup></sub>
+- 4 Male-Male Jumper-wires
+- Verbindung zwischen controller und LED-Streifen
+   - Male-Female Jumper-wires
+##### Soft (Um verschiedene Versionen (z.B. mit oder ohne TrustZone) auszuführen)
+- STM32CubeProgrammer
+   - theoretisch nicht nötig, da das CLI bereits mit der IDE kommt, wer lieber ein GUI hat, bitteschön :)
 
 ## Erstes Ausführen
 
