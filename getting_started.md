@@ -1,5 +1,22 @@
-
+[weiteres](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#%C3%9Cbernahme)
 # Startup des Projektes
+- [hard-/software](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#ben%C3%B6tigte-hard--software)
+- [erstes Ausführen](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#erstes-ausf%C3%BChren)
+
+## Benötigte Hard-/ Software
+#### Dringend
+##### Hard
+- Nucleo L552ze-q (theoretisch erweiterbar auf alle Boards mit TrustZone)
+- micro-USB Datenkabel
+- euer PC
+##### Soft
+- [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)
+- git 
+#### Optional
+##### Hard
+- 
+##### Soft
+- 
 
 ## Erstes Ausführen
 
