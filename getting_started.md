@@ -54,6 +54,10 @@
 10. Nun sollte das ganze Band zwischen Blau und Grün Übergehen ^^
     - Falls nicht siehe [TroubleShooting-Guide](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F) aufsuchen
 
+### Unterschiedliche Configs
+11. Um TrustZone zu deaktivieren öffne den CubeProgrammer
+12. Setze hier unter OB (option-bytes) TZEN (**T**rust**Z**one-**En**abled) auf 0 oder 1 (Niemals 2!)
+13. Bei TZEN=0 sollten nun auch die roten LEDs leuchten
 
 # Übernahme
 Falls Interesse besteht, nicht nur den Code über ein Fork mitzunehmen, sondern gleich das ganze Projekt, inklusive Kanban-[Board](https://github.com/HannesGitH/SWP_Telematik/projects/1), Issues, Wiki und einfach allem drum und dran, gebt mir gerne (unter hanneh00@ unsere-uni-standart-addresse) Bescheid, dann kann ich euch zum neuen Maintainer/Inhaber dieses Repos machen :)
