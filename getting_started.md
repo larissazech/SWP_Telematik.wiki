@@ -45,6 +45,15 @@
     - Andernfalls [TroubleShooting-Guide](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F) aufsuchen 
 
 ## Weiteres Arbeiten
+### Mehr _PEPP_ durch mehr LEDs
+7. Gerät (und Netzteil!) vom Strom trennen
+8. Gemäß des hier hoffentlich bald eintreffenden Schaltplans verkabeln
+    - <sub><sup>Der Daten und Clock-Pin, können dabei auch anders gewählt werden, müssten dann aber [hier](https://github.com/HannesGitH/SWP_Telematik/blob/1c406a1ce3bcbf788c1bdd2144e6bac992a5328a/Demonstrator/Secure/Src/LEDController.cpp#L91) (oder [hier](https://github.com/HannesGitH/SWP_Telematik/blob/1c406a1ce3bcbf788c1bdd2144e6bac992a5328a/Demonstrator/Secure/Src/main.c#L126)) angepasst werden</sup></sub>
+9. Erst als letztes das Netzteil anschließen
+    - Alles auf eigene Verantwortung, die 12V nach dem Netzteil sind allerdings normalerweise für den Menschen ungefährlich (für das board aber schon)
+10. Nun sollte das ganze Band zwischen Blau und Grün Übergehen ^^
+    - Falls nicht siehe [TroubleShooting-Guide](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F) aufsuchen
+
 
 # Übernahme
 Falls Interesse besteht, nicht nur den Code über ein Fork mitzunehmen, sondern gleich das ganze Projekt, inklusive Kanban-[Board](https://github.com/HannesGitH/SWP_Telematik/projects/1), Issues, Wiki und einfach allem drum und dran, gebt mir gerne (unter hanneh00@ unsere-uni-standart-addresse) Bescheid, dann kann ich euch zum neuen Maintainer/Inhaber dieses Repos machen :)
