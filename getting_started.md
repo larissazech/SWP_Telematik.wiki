@@ -47,7 +47,8 @@
 ## Weiteres Arbeiten
 ### Mehr _PEPP_ durch mehr LEDs
 7. Gerät (und Netzteil!) vom Strom trennen
-8. Gemäß des hier hoffentlich bald eintreffenden Schaltplans verkabeln
+8. So verkabeln:
+    - <img src="/HannesGitH/SWP_Telematik/blob/static/assets/img/schaltplan/schaltplan_beschriftet.jpg" alt="schaltplan" height="500" />
     - <sub><sup>Der Daten und Clock-Pin, können dabei auch anders gewählt werden, müssten dann aber [hier](https://github.com/HannesGitH/SWP_Telematik/blob/1c406a1ce3bcbf788c1bdd2144e6bac992a5328a/Demonstrator/Secure/Src/LEDController.cpp#L91) (oder [hier](https://github.com/HannesGitH/SWP_Telematik/blob/1c406a1ce3bcbf788c1bdd2144e6bac992a5328a/Demonstrator/Secure/Src/main.c#L126)) angepasst werden</sup></sub>
 9. Erst als letztes das Netzteil anschließen
     - Alles auf eigene Verantwortung, die 12V nach dem Netzteil sind allerdings normalerweise für den Menschen ungefährlich (für das board aber schon)
