@@ -41,6 +41,7 @@
 5. Projekt ausführen 
     - Nucleo-L552ZE-Q via micro-USB an den PC anschliessen
     - Auf den Pfeil oder Den Käfer zum Ausführen bzw. Debuggen der Anwendung klicken
+        -falls ein Fenster zur Auswahl aufkommt, einfach `STM32 Cortex-M C/C++ Application` auswählen und Okay drücken
 6. Nun sollten die LEDs auf dem Board zwischen blau und grün wechseln
     - Andernfalls [TroubleShooting-Guide](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F) aufsuchen 
 
