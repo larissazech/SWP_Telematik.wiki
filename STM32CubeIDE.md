@@ -28,8 +28,8 @@ After changes have been made to the .ioc-file save it and the code generation sh
 
 ### Enable FreeRTOS
 
-Once you open the .ioc-File in the, navigate to the point Middleware on the left hand side of the provided GUI. There you choose FreeRTOS and choose the interface you want to use. Once you have chosen a CMSIS version you have the option to configure other parameters. Mainly interessting for our application is the configuration of the "Tasks and Queues" rider. Here you can add new tasks and configure already exisitng tasks. One think you should be cautious about is for example to make sure that you allocate enough Stack for the tasks. (see known issue when calling osDealy).
-Note: When you use FreeRTOS, you may also need to change the timer used in the .ioc-file
+Once you open the .ioc-File in the, navigate to the point Middleware on the left hand side of the provided GUI. There you choose FreeRTOS and choose the interface you want to use. Once you have chosen a CMSIS version you have the option to configure other parameters. Mainly interessting for our application is the configuration of the "Tasks and Queues" rider. Here you can add new tasks and configure already exisitng tasks.
+A more extensive description and other things you should consider can be found in the page about [FreeRTOS](/HannesGitH/SWP_Telematik/wiki/FreeRTOS/)
 
 ### Enable Interrupts
 
