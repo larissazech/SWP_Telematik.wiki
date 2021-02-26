@@ -1,5 +1,15 @@
 fear no more !
 
+# Brechstangen
+### BuildProbleme
+```
+- project-> clean -> all
+
+- build secure
+- build nonsecure
+```
+
+
 # Installation
 <details>
   <summary>Problemlösungen zeigen</summary>
@@ -9,6 +19,12 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 </details>
 
 
+# Building/Compiling/Assebling
+<details><summary>Problemlösungen zeigen</summary>
+
+### "undefined reference to `Secure[...]"
+- erst Secure bauen dann nichtsecure, siehe [Brechstange](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F/#buildprobleme)
+</details>
 
 
 # Running/Debugging
