@@ -9,4 +9,4 @@ Das Endgültige Ergebnis wird [hier](https://github.com/HannesGitH/SWP_Telematik
 
 ## An die Nachfolgenden:
 ### Getting Started
-Eine Anleitung, wie ihr euch in das Projekt einarbeitet und mit dem Weitermachen anfangen könnt, findet ihr [hier}(/HannesGitH/SWP_Telematik/wiki/getting_started).
+Eine Anleitung, wie ihr euch in das Projekt einarbeitet und mit dem Weitermachen anfangen könnt, findet ihr [hier](/HannesGitH/SWP_Telematik/wiki/getting_started).
