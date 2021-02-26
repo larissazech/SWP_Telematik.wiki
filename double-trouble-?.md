@@ -16,7 +16,13 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 
 ### Es passiert irgendwie nix
 ### Der Debugger bekommt keine Verbindung
-- Stell sicher, dass dein USB-Kabel Datenübertragung unterstützt
+- Stell sicher, dass dein USB-Kabel Datenübertragung unterstützt#
+
+### Der Debugger verliert wieder umgehend seine Verbindung
+- Das soll so sein wenn du auf "run" statt auf "debug" drückst
+
+### Der Debugger toggelt keine breakpoints / ist in einer Dauerschleife
+- einmal den schwarzen Reset-Knopf drücken 
 </details>
 
 
