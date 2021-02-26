@@ -14,3 +14,7 @@
 ### Tools
 - [STM32CubeIDE](/HannesGitH/SWP_Telematik/wiki/STM32CubeIDE)
 - [STM32CubeProgrammer](/HannesGitH/SWP_Telematik/wiki/STM32CubeProgrammer)
+
+### Middleware
+- [FreeRTOS](/HannesGitH/SWP_Telematik/wiki/FreeRTOS)
+- [HAL](HannesGitH/SWP_Telematik/wiki/HAL)
