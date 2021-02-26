@@ -1,18 +1,29 @@
 fear no more !
 
 # Installation
-
+<details>
+  <summary>Problemlösungen zeigen</summary>
+  
 ### Ich kann die CubeIDE nicht herunterladen
 stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben Browserinstanz geöffnet wird, in welcher du den Download angefordert hast. 
+</details>
+
+
 
 
 # Running/Debugging
+<details><summary>Problemlösungen zeigen</summary>
 
 ### Es passiert irgendwie nix
 ### Der Debugger bekommt keine Verbindung
 - Stell sicher, dass dein USB-Kabel Datenübertragung unterstützt
+</details>
+
+
 
 # Andere Probleme
+<details><summary>Problemlösungen zeigen</summary>
+
 
 #### Disable TrustZone and Read Out Protection
 If TrustZone is enabled it is not possible to disable it without activating the Read Out Protection and boot to RSS (Root Security Service), which boots the core in an unsecure state. However, before one should enable TrustZone and the Read Out Protection there are some important things to be checked:
@@ -24,6 +35,8 @@ If TrustZone is enabled it is not possible to disable it without activating the 
 Once these options have been checked, you may proceed to set the RDP Level to 0.5 or 1. Once you have raised the Level of the Read Out Protection you will not be able to connect yout device with the STM32CubeProgrammer, at least not until you boot to RSS.
 RSS can be booted by connecting Pin 5 and 7 at C11. Once these Pins are connected, you can reset the device. If the blue and red LED are turned on, you have sucessfully bootes to RSS. Now you can connect with the STM32CubeProgrammer and disable the Read Out Protection and TrustZone (TZEN Bit). After another reset, the device should be fully accessible and TrustZone is diabled
 
+
+</details>
 
 Ist hier keine Lösung für euer Problem zu finden, ihr denkt aber wir sind daran schuld, dann meldet euch gerne!
 Vielleicht findet ihr ja aber auch schon eine Lösung in den [Issues](https://github.com/HannesGitH/SWP_Telematik/issues?q=is%3Aissue) denen wir schon begegnet sind.
