@@ -42,3 +42,9 @@ If you need to add files manually to the project, you should use already use dir
 Note: For sourcecode, you still need to add links or files as described above
 
 ## Usage of NonSecure Callable functions
+
+The main goal of the project was to demonstrate how TrustZone protects a LED which we have successfully demonstrated. In this chapter we will look into the most important functionality that makes TrustZone work correctly: NonSecure Callable functions.
+If you are writng an application in the NonSecure area, you might need to invocate a service of the secure area. To gain that privilege, one calls a function marked as NonSecure Callable (NSC). For that purpose any project generated with TrustZone features a file called "secure_nsc.c". In there are some functions defined with the macro "secureportNON_SECURE_CALLABLE", this is the prefix every function needs, if one wants to add NSC-Functions. New NSC-Functions should be added there.
+After that the header file with the defined function must be included. It doesn't matter that the file is in the secure project meaning that you can use the funtions in the NonSecure project without any further steps.
+
+### Further technical explanation and possible attack
