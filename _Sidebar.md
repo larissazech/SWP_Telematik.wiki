@@ -17,4 +17,4 @@
 
 ### Middleware
 - [FreeRTOS](/HannesGitH/SWP_Telematik/wiki/FreeRTOS)
-- [HAL](HannesGitH/SWP_Telematik/wiki/HAL)
+- [HAL](/HannesGitH/SWP_Telematik/wiki/HAL)
