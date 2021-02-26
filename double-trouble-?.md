@@ -20,7 +20,7 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 </details>
 
 
-# Building/Compiling/Assebling
+# Building/Compiling/Assembling
 <details><summary>Problemlösungen zeigen</summary>
 
 ### "undefined reference to `Secure[...]"
