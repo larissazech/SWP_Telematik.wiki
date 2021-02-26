@@ -1,5 +1,9 @@
 # STM32CubeProgrammer
 
+## About the CubeProgrammer
+
+The CubeProgrammer is a GUI for CLI delivered with the STM32CubeIDE. As such the STM32CubeProgrammer is completely optional for the project. Nonetheless, we have discovered that there might arise some issues with the CLI that we couldn't pin to a certain cause. Therefore we recommend the usage of the STM32CubeProgrammer and the below described features.
+
 ## Warnings about using Read out Protection (RDP) and TrustZone (TZ)
 Please note these warnings before you start configuring your board
 - In the Option Bytes configuration, there is a rider called RDP. Do NOT configure RDP to be on level 2, you will not be able to work with the board anymore
@@ -59,3 +63,8 @@ Here is the standard configuration of the Option Bytes both of us used during th
 ### Without TrustZone
 
 Other than some missing options and TrustZone being disabled, all configurations mentioned above apply to the NonSecure project
+
+## Other useful options
+
+- On the bottom left corner there is an eraser symbol. You may use this as this erases the complete flash memory
+- In the top left corner there is a pencil depicted. You may use this to read data in a specific location. This can be useful for troubleshooting (see the section about [troubleshooting](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F))
