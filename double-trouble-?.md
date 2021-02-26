@@ -9,6 +9,7 @@ fear no more !
 - build nonsecure
 ```
 
+---
 
 # Installation
 <details>
@@ -59,6 +60,8 @@ RSS can be booted by connecting Pin 5 and 7 at C11. Once these Pins are connecte
 
 
 </details>
+
+---
 
 Ist hier keine Lösung für euer Problem zu finden, ihr denkt aber wir sind daran schuld, dann meldet euch gerne!
 Vielleicht findet ihr ja aber auch schon eine Lösung in den [Issues](https://github.com/HannesGitH/SWP_Telematik/issues?q=is%3Aissue) denen wir schon begegnet sind.
