@@ -22,6 +22,9 @@ alles via CubeProgrammer Löschen (siehe [hier](https://github.com/HannesGitH/SW
 stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben Browserinstanz geöffnet wird, in welcher du den Download angefordert hast. 
 </details>
 
+### Meine CubeProgrammer Installation verschwindet andauernd
+- nein tut sie nicht, sie registriert sich bloß in keiner der Windows entries für Apps o.Ä. 
+- Einfach "C:\Program Files\STMicroelectronics\STM32Cube\STM32CubeProgrammer\bin\" oder deinen Installationspfad öffnen
 
 # Building/Compiling/Assembling
 <details open><summary>Problemlösungen</summary>
