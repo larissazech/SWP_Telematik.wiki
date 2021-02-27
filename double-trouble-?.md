@@ -41,6 +41,7 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 <details open><summary>Problemlösungen</summary>
 
 ## Siehe hierzu auch unter [Programmer](https://github.com/HannesGitH/SWP_Telematik/wiki/STM32CubeProgrammer)
+- disconnect cubeprogrammer when flashing a new sketch
 
 ### "Data mismatch found at [...]"
 - Stelle sicher, dass die Trustzone-Configuration, die momentan auf dem Board vorhanden ist mit der des Projektes übereinstimmt
@@ -50,6 +51,7 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 
 ### "Error in STM32CubeProgrammer"
 - Stelle sicher, dass die Board-Configuration korrekt ist, z.b. dass die watermark-Region korrekt gesetzt sind, siehe dazu auch [hier](https://github.com/HannesGitH/SWP_Telematik/wiki/STM32CubeProgrammer#board-configuration)
+
 
 </details>
 
