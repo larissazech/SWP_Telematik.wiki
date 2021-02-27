@@ -1,6 +1,9 @@
 fear no more !
 
 # Brechstangen
+### Flashing/Running etc
+alles via CubeProgrammer Löschen (siehe [hier](https://github.com/HannesGitH/SWP_Telematik/wiki/STM32CubeProgrammer#other-useful-options))
+
 ### BuildProbleme
 ```
 - project-> clean -> all
@@ -29,9 +32,20 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 - erst Secure bauen dann nichtsecure, siehe [Brechstange](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F/#buildprobleme)
 </details>
 
+# Flashing
+<details><summary>Problemlösungen zeigen</summary>
+## Siehe hierzu auch unter [Programmer](https://github.com/HannesGitH/SWP_Telematik/wiki/STM32CubeProgrammer)
+
+### "Data mismatch found at [...]"
+- Stelle sicher, dass die Trustzone-Configuration, die momentan auf dem Board vorhanden ist mit der des Projektes übereinstimmt
+
+</details>
 
 # Running/Debugging
 <details><summary>Problemlösungen zeigen</summary>
+### Probleme mit dem OS? z.B. dass ein thread nicht ordentlich ausgeführt wird, oder `osDelay` in einer Dauerschleife hängt?
+- liegt wahrscheinlich daran, dass der entsprechende Thread einen größeren Thread braucht.
+    - gehe dazu in die .ioc-Datei unter freeRTOS -> tasks und queues -> entsprechender Thread und erhöhe die Stack-Size
 
 ### Es passiert irgendwie nix
 ### Der Debugger bekommt keine Verbindung
@@ -50,15 +64,18 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 <details><summary>Problemlösungen zeigen</summary>
 
 
-#### Disable TrustZone and Read Out Protection
-If TrustZone is enabled it is not possible to disable it without activating the Read Out Protection and boot to RSS (Root Security Service), which boots the core in an unsecure state. However, before one should enable TrustZone and the Read Out Protection there are some important things to be checked:
-1. NEVER use Read Out Protection Level 2, once activated, the board will be locked forever
-2. Before enabling Read Out Protection Level 0.5 or 1, make sure to check the following options in the STM32CubeProgrammer:
-    - The BOOT LOCK Bit has to be set to 0
-    - The nSWBOOT0 has to be set to 1
-3. Also in the STM32CubeProgrammer, at the adresse 0x0BF97FFE, the Value should not be 0x00D0
-Once these options have been checked, you may proceed to set the RDP Level to 0.5 or 1. Once you have raised the Level of the Read Out Protection you will not be able to connect yout device with the STM32CubeProgrammer, at least not until you boot to RSS.
-RSS can be booted by connecting Pin 5 and 7 at C11. Once these Pins are connected, you can reset the device. If the blue and red LED are turned on, you have sucessfully bootes to RSS. Now you can connect with the STM32CubeProgrammer and disable the Read Out Protection and TrustZone (TZEN Bit). After another reset, the device should be fully accessible and TrustZone is diabled
+### Disable TrustZone and Read Out Protection
+
+1. connect CubeProgrammer
+2. set RDP to 0.5 (aka 0x55) but **keep nBOOT0 and nSWBOOT0 OB activated as this is the only way to get the Board into RSS-mode from which the regression can be done**
+3. Apply
+4. get Device into RSS mode
+    - connect Boot0 pin to vdd
+    - push reset button (the black one on the board itself)
+    - blue and red should light up
+5. connect CubeProgrammer via HotPlug mode
+6. set RDP to 0 and TZEN also 
+7. Apply and done TZ is now disabled
 
 
 </details>
