@@ -22,6 +22,8 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 
 # Building/Compiling/Assembling
 <details><summary>Problemlösungen zeigen</summary>
+### bei mir klappt alles bei wem anders aber nicht
+- Stell sicher, dass, falls neue Dateien hinzugefügt wurden, diese mit relativen Pfaden angegeben sind (in der .project Datei sollte kein C:/ o.Ä. vorkommen, sondern nur Sachen wie $%7BPARENT-2-PROJECT_LOC%7D/)
 
 ### "undefined reference to `Secure[...]"
 - erst Secure bauen dann nichtsecure, siehe [Brechstange](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F/#buildprobleme)
