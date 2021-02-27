@@ -15,8 +15,8 @@ alles via CubeProgrammer Löschen (siehe [hier](https://github.com/HannesGitH/SW
 ---
 
 # Installation
-<details>
-  <summary>Problemlösungen zeigen</summary>
+<details open>
+  <summary>Problemlösungen</summary>
   
 ### Ich kann die CubeIDE nicht herunterladen
 stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben Browserinstanz geöffnet wird, in welcher du den Download angefordert hast. 
@@ -24,7 +24,7 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 
 
 # Building/Compiling/Assembling
-<details><summary>Problemlösungen zeigen</summary>
+<details open><summary>Problemlösungen</summary>
 
 ### bei mir klappt alles bei wem anders aber nicht
 - Stell sicher, dass, falls neue Dateien hinzugefügt wurden, diese mit relativen Pfaden angegeben sind (in der .project Datei sollte kein C:/ o.Ä. vorkommen, sondern nur Sachen wie $%7BPARENT-2-PROJECT_LOC%7D/)
@@ -35,7 +35,7 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 
 
 # Flashing
-<details><summary>Problemlösungen zeigen</summary>
+<details open><summary>Problemlösungen</summary>
 
 ## Siehe hierzu auch unter [Programmer](https://github.com/HannesGitH/SWP_Telematik/wiki/STM32CubeProgrammer)
 
@@ -52,7 +52,7 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 
 
 # Running/Debugging
-<details><summary>Problemlösungen zeigen</summary>
+<details open><summary>Problemlösungen</summary>
 
 ### Probleme mit dem OS? z.B. dass ein thread nicht ordentlich ausgeführt wird, oder `osDelay` in einer Dauerschleife hängt?
 - liegt wahrscheinlich daran, dass der entsprechende Thread einen größeren Thread braucht.
@@ -72,7 +72,7 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 
 
 # Andere Probleme
-<details><summary>Problemlösungen zeigen</summary>
+<details open><summary>Problemlösungen</summary>
 
 
 ### Disable TrustZone and Read Out Protection
