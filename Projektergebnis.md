@@ -1,1 +1,2 @@
-[Getting Started](/HannesGitH/SWP_Telematik/wiki/getting_started)
+## [Getting Started](/HannesGitH/SWP_Telematik/wiki/getting_started)
+Falls es dabei, oder kurz danach noch Probleme gibt, schaut im [Trouble-Shooting-Guide](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F)
