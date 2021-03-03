@@ -5,6 +5,6 @@ Eine Anleitung, wie ihr euch in das Projekt einarbeitet und mit dem Weitermachen
 Für eine schnelle Übersicht über dieses Repo, einfach [hier](https://github.com/HannesGitH/SWP_Telematik/wiki/wiki/Git-Guide) vorbeischauen.
 
 ### Ergebnis
-Das Endgültige Ergebnis wird [hier](https://github.com/HannesGitH/SWP_Telematik/wiki/Projektergebnis) zu sehen sein.
+Eine Beschreibung des Projektes gibt es [hier](https://github.com/HannesGitH/SWP_Telematik/wiki/Projektergebnis).
 
 
