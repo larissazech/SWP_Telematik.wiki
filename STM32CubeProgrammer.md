@@ -2,7 +2,7 @@
 
 ## About the CubeProgrammer
 
-The CubeProgrammer is a GUI for CLI delivered with the STM32CubeIDE. As such the STM32CubeProgrammer is completely optional for the project. Nonetheless, we have discovered that there might arise some issues with the CLI that we couldn't pin to a certain cause. Therefore we recommend the usage of the STM32CubeProgrammer and the below described features.
+The CubeProgrammer is a GUI for a CLI delivered with the STM32CubeIDE. As such the STM32CubeProgrammer is completely optional for the project. Nonetheless, we have discovered that there might arise some issues with the CLI that we couldn't pin to a certain cause. Therefore we recommend the usage of the STM32CubeProgrammer and the below described features. *We strongly recommend to check out the getting started guide or the warning section before you change any settings in the CubeProgrammer*
 
 ## Warnings about using Read out Protection (RDP) and TrustZone (TZ)
 Please note these warnings before you start configuring your board
@@ -14,7 +14,7 @@ Please note these warnings before you start configuring your board
 
 ### With TrustZone
 
-Here is the standard configuration of the Option Bytes both of us used during the project. You may fall back to these if you have any trouble downloading or flashing the board with the CubeIDE. Furthermore, there is a label [required] for configurations that are strictly required by documentation. All other configuration are, as far as e can tell, not necessary. Nevertheless, they are documented in case there are unknown dependencies opun these configurations
+Here is the standard configuration of the Option Bytes both of us used during the project. You may fall back to these if you have any trouble downloading or flashing the board with the CubeIDE. Furthermore, there is a label [required] for configurations that are strictly required by documentation. All other configuration are, as far as we can tell, not necessary. Nevertheless, they are documented in case there are unknown dependencies between these configurations
 
 #### RDP = AA (Level 0)
 
