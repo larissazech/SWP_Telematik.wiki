@@ -2,7 +2,7 @@
 
 ## About HAL
 
-HAL is a low level abstraction from the Hardware actually present on the board. In our case HAL is used rarely, but we used it a lot in the beginning before we decided to choose one of the examples as the code base, so you may find this page useful if you want to start with your own project.
+HAL is a low level abstraction from the Hardware actually present on the board. In our case HAL is used rarely, but we used it a lot in the beginning before we decided to with one of the examples, so you may find this page useful if you want to start with your own project idea.
 
 ## Suspend- and Resume HAL Tick
 
