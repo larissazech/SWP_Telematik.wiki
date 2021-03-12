@@ -2,7 +2,7 @@
 
 ## About FreeRTOS
 
-FreeRTOS is a realtime operating system for embedded devices. It main feature is a scheduler that we are using to differentiate between working thread and attacking thread.
+FreeRTOS is a realtime operating system for embedded devices. It mainly feature is a scheduler that we are using to differentiate between working thread and attacking thread.
 
 ## Configuration of FreeRTOS for the project
 
@@ -19,9 +19,9 @@ Before you can start creating tasks, the Scheduler must be initilaized with "osK
 
 ### Creation of tasks
 
-To create a new task, one uses "osThreadNew([Starting Function], [(void *) Argument Vector], [Task Attributes])". The Attributes are passed via a struct called "osThreadAttr_t([(char*) Name], [(osPriority_t) Priority], [(int) Stack Size])". As far as examples go, there should be one in the automatically generated code in the main.c. (DefaultTask)
-CMSIS doesn't allow the creation of tasks during an interrupt. However, you may change the code to allow for just that. Go to cmsis_os2.c at line 415 and remove "!IS_IRQ()". We only use this option to create a thread upon interruptong once and it doesn't cause any trouble, but you might want to remember that this optoin has been changed.
+To create a new task, one uses "osThreadNew([Starting Function], [(void *) Argument Vector], [Task Attributes])". The Attributes are passed via a struct called osThreadAttr_t([(char*) Name], [(osPriority_t) Priority], [(int) Stack Size]). As far as examples go, there should be one in the automatically generated code in the main.c. (DefaultTask)
+CMSIS doesn't allow the creation of tasks during an interrupt. However, you may change the code to allow for just that. Go to cmsis_os2.c at line 415 and remove "!IS_IRQ()". We only use this option once to create a thread during an interrupt and it doesn't cause any trouble, but you might want to remember that this optoin has been changed.
 
 ## Possible Attack
 
-As describe [here](https://blog.zimperium.com/freertos-tcpip-stack-vulnerabilities-details/) in FreeRTOS version 10.0.1 some vulnerabilities were discovered. Among these we have considere to exploit the one that is based on the wrong handling of a failed connection. If one considers to use this attack, the board must either be changed or one must find a way to establish a connection that can use this API.
+As describe [here](https://blog.zimperium.com/freertos-tcpip-stack-vulnerabilities-details/) in FreeRTOS version 10.0.1 some vulnerabilities were discovered. Among these we have considered to exploit the one that is based on the wrong handling of a failed connection. If one considers to use this attack, the board must either be changed or one must find a way to establish a connection that can use this API.
