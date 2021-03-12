@@ -19,3 +19,6 @@ Beide Varianten wurden in dem [LEDController](https://github.com/HannesGitH/SWP_
 
 ### Threads, Angriff und Interrupts
 
+In order to design the demonstrator more interactive we chose to create the attack after the user pushed the blue USER button. We explained how to enable interrupts in the section about [STM32CubeIDE](https://github.com/HannesGitH/SWP_Telematik/wiki/STM32CubeIDE). Besides enabling the interrupt and disable some features of CMSIS (see section about [FreeRTOS](https://github.com/HannesGitH/SWP_Telematik/wiki/FreeRTOS), "Creation of Tasks") we manually created a thread. This Thread was handwritten, as auto-generated threads are created before the Scheduler of FreeRTOS starts.
+This thread tries to toggle the leds which are marked marked as secure (see above) via a nonsecure function (BSP_LED_Toggle which mainly controls HAL_GPIO_TogglePin).
+To check that the board is actually running correctly and doesn't run into any faults there are two autmatically generated threads which toggle the green and blue LED through a NSC-Function. It is required to call osDelay after every function call to make sure the LEDs are actually blinking and are not permanently on.
