@@ -60,7 +60,7 @@ stell sicher, dass du den Link, der dir per eMail geschickt wurde, in derselben 
 <details open><summary>Problemlösungen</summary>
 
 ### Probleme mit dem OS? z.B. dass ein thread nicht ordentlich ausgeführt wird, oder `osDelay` in einer Dauerschleife hängt?
-- liegt wahrscheinlich daran, dass der entsprechende Thread einen größeren Thread braucht.
+- liegt wahrscheinlich daran, dass der entsprechende Thread einen größeren Stack braucht.
     - gehe dazu in die .ioc-Datei unter freeRTOS -> tasks und queues -> entsprechender Thread und erhöhe die Stack-Size
 
 ### Es passiert irgendwie nix
