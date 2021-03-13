@@ -19,7 +19,7 @@ Before you can start creating tasks, the Scheduler must be initilaized with "osK
 
 ### Creation of tasks
 
-To create a new task, one uses `osThreadNew([Starting Function], [(void *) Argument Vector], [Task Attributes])`. The Attributes are passed via a struct called `osThreadAttr_t([(char*) Name], [(osPriority_t) Priority], [(int) Stack Size])`. As far as examples go, there should be one in the automatically generated code in the main.c. (DefaultTask)
+To create a new task, one uses `osThreadNew(_Starting_Function_, (void *) _arg_vec_, _task_attributes_)`. The Attributes are passed via a struct called `osThreadAttr_t((char*) _Name_, (osPriority_t) _Priority_, (int) _Stack_Size_)` <sub>(with all the code like `_x_` beeing the parameters)</sub>. As far as examples go, there should be one in the automatically generated code in the main.c. (DefaultTask)
 CMSIS doesn't allow the creation of tasks during an interrupt. However, you may change the code to allow for just that. Go to cmsis_os2.c at line 415 and remove `!IS_IRQ()`. We only use this option once to create a thread during an interrupt and it doesn't cause any trouble, but you might want to remember that this optoin has been changed.
 
 ## Possible Attack
