@@ -28,7 +28,7 @@ After changes have been made to the .ioc-file save it and the code generation sh
 
 ### Enable FreeRTOS
 
-Once you open the .ioc-File, navigate to the point Middleware on the left hand side of the provided GUI. There you choose FreeRTOS and select the interface you want to use. Once you have chosen a CMSIS version you have the option to configure other parameters. Mainly interessting for our application is the configuration of the "Tasks and Queues" rider. Here you can add new tasks and configure already exisitng tasks.
+Once you open the .ioc-File, navigate to the point Middleware on the left hand side of the provided GUI. There you choose FreeRTOS and select the interface you want to use. Once you have chosen a CMSIS version you have the option to configure other parameters. Mainly interresting for our application is the configuration of the "Tasks and Queues" rider. Here you can add new or configure already exisitng tasks.
 A more extensive description and other things you should consider can be found in the page about [FreeRTOS](/HannesGitH/SWP_Telematik/wiki/FreeRTOS/)
 
 ### Enable Interrupts
@@ -38,7 +38,7 @@ Now, open the System Core dropdown menu on the lefthand side of the GUI, there s
 
 ## Add custom files
 
-If you need to add files manually to the project, you should use already used directories in which source-code already exists. That way you avoid the most problems arisng with the IDE not findnig your file. If, on the other hand, you want to use an external library that you want to add manually, you need to add the paths to the to the project. You do so by right clicking on the blue project file in the IDE > Properties > C/C++ General > Paths and Symbols, there you can add header files that are needed. To link files within your project you may right-click on the folder that you want your link to be placed > new > File > Advanced, there check the box "Link to file in the file systems" and search for the file or folder you want to create the link for.  
+If you need to add files manually to the project, you should use already used directories in which source-code already exists. That way you avoid the most problems arising with the IDE not finding your file. If, on the other hand, you want to use an external library that you want to add manually, you need to add the paths to the to the project. You do so by right clicking on the blue project file in the IDE > Properties > C/C++ General > Paths and Symbols, there you can add header files that are needed. To link files within your project you may right-click on the folder that you want your link to be placed > new > File > Advanced, there check the box "Link to file in the file systems" and search for the file or folder you want to create the link for.  
 Please note that the option to link files can be applied for header-files as well as for source-code. The option to name the IDE new paths are only working for header files.
 
 ## Usage of NonSecure Callable functions
@@ -49,7 +49,7 @@ The main goal of the project was to demonstrate how TrustZone protects a LED whi
 
 ### Usage of NSC-Functions
 
-If you are writng an application in the NonSecure area, you might need to invocate a service of the secure area. To gain that privilege, one calls a function marked as NonSecure Callable (NSC). For that purpose any project generated with TrustZone features a file called "secure_nsc.c". In there are some functions defined with the macro "secureportNON_SECURE_CALLABLE", this is the prefix every function needs, if one wants to add NSC-Functions. New NSC-Functions should be added there.  
+If you are writing an application in the NonSecure area, you might need to invocate a service of the secure area. To gain that privilege, one calls a function marked as NonSecure Callable (NSC). For that purpose any project generated with TrustZone features a file called "secure_nsc.c". In there are some functions defined with the macro "secureportNON_SECURE_CALLABLE", this is the prefix every function needs, if one wants to add NSC-Functions. New NSC-Functions should be added there.  
 After that the header file with the defined function must be included. It doesn't matter that the file is in the secure project meaning that you can use the funtions in the NonSecure project without any further steps.
 
 ### Further technical explanation and possible attack
