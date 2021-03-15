@@ -4,7 +4,7 @@
 - [first run](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#erstes-ausf%C3%BChren)
 
 ## Needed hardware/software
-### Urgent
+### Needed indeed
 ##### Hard
 - Nucleo L552ze-q (theoretically expandable to all boards with TrustZone)
 - micro-USB data cable
