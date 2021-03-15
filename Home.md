@@ -1,21 +1,24 @@
-# Willkommen
+# Welcome
 ### Getting Started
-Eine Anleitung, wie ihr euch in das Projekt einarbeitet und mit dem Weitermachen anfangen könnt, findet ihr [hier](/HannesGitH/SWP_Telematik/wiki/getting_started).
+Instructions on how to familiarize yourself with the project and how to continue from there on can be found [here](/HannesGitH/SWP_Telematik/wiki/getting_started).
 
 
-### Ergebnis
-Eine Beschreibung des Projektes gibt es [hier](https://github.com/HannesGitH/SWP_Telematik/wiki/Projektergebnis).
+### Result
+A description of the project is available [here](https://github.com/HannesGitH/SWP_Telematik/wiki/Projektbeispiel).
 
-## Doku
-Entsprechende Dokumentation findet ihr hier rechts in der Sitebar -> 
-Dabei empfiehlt es sich vorerst das Ergebnis anzuschauen und dann mit dem Getting Started Guide anzufangen. Interessant zu lesen, um zu verstehen, bevor man es selber falsch macht, sind außerdem die Sektionen über die zu verwendenden Tools.
+## Documentary
+Corresponding documentation can be found in the sitebar to your right ->
+It is advisable to first look at the result and then start with the Getting Started Guide. Also interesting to read (to understand before you get it wrong yourself) are the sections on the tools to use.
 
-Falls dabei (oder im späteren Verlauf) Probleme oder Fragen auftreten, steht der Troubleshooting Guide zur Verfügung.
+If problems or questions arise during this (or later), the Troubleshooting Guide is available.
 
-Entscheidet ihr euch weitere Hardware zu verwenden so schaut im HAL-wiki nach. 
-Ebenfalls interessant, wenn weitere Erklärung gewünscht ist, ist die Seite über FreeRTOS, das betriebssystem, welches innerhalb unseres Projektes auf dem Board läuft.
+If you decide to use additional hardware, look it up in the HAL-wiki.
+Also of interest, if further explanation is required, is the page about FreeRTOS, the operating system that runs on the board within our project.
 
-## Branches und Aufbau 
-Unser momentaner  
+## Branches and structure
+The main branch we did our development on is the dev-branch. The other ones were branched to add specific features. The only one currently not merged is the one fixing issue 70 (look at Results)
+
+### Structure 
+Inside this branch there are two main Projects: withTZ and withoutTZ, beeing what the name suggests. The withTZ projects itself consists out of two parts, the secure and the non-secure partition. For further Information see getting started and results.
 
 
