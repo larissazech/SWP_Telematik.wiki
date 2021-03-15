@@ -1,4 +1,4 @@
-## Wichtige Seiten
+## Important pages
 
 ### [Home](/HannesGitH/SWP_Telematik/wiki)
 
@@ -7,8 +7,8 @@
 - [TroubleShoot](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F)
 
 ### Doku
-- [Ergebnis](/HannesGitH/SWP_Telematik/wiki/Projektergebnis)
-- [Der Weg dahin](/HannesGitH/SWP_Telematik/wiki/Der_Weg_ist_das_Ziel)
+- [Result](/HannesGitH/SWP_Telematik/wiki/Projektergebnis)
+- [dis is da way](/HannesGitH/SWP_Telematik/wiki/Der_Weg_ist_das_Ziel)
 
 ### Tools
 - [STM32CubeIDE](/HannesGitH/SWP_Telematik/wiki/STM32CubeIDE)
