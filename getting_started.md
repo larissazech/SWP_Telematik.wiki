@@ -33,7 +33,8 @@
 3. open the project with the CubeIDE
     - Open the CubeIDE
     - File > Open Projects From File System... > select `folder`/Demonstartor/ > finish
-4. build project
+4. build projects
+    Our project currently consists out of two parts: with and without TZEN. Those are pretty much the same, but one of them has Secureoty enabled , the other not. To Build the Secure (withTZ) Project:
     - Expand Demonstartor
     - select Secure and build with the hammer icon
     - same for Non-Secure (important: only after secure is built)
@@ -41,7 +42,7 @@
 5. run project 
     - Connect Nucleo-L552ZE-Q via micro-USB to the PC
     - Click on the arrow or the beetle to run or debug the application.
-        -If a selection window pops up, simply select 'STM32 Cortex-M C/C++ Application' and press OK. 6.
+        -If a selection window pops up, simply select 'STM32 Cortex-M C/C++ Application' and press OK.
 6. now the LEDs on the board should change between blue and green
     - Otherwise go to [TroubleShooting-Guide](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F) 
 
@@ -53,10 +54,11 @@
     - <sub><sup>The data and clock pin, can also be chosen differently, but would then have to be adjusted [here](https://github.com/HannesGitH/SWP_Telematik/blob/1c406a1ce3bcbf788c1bdd2144e6bac992a5328a/Demonstrator/Secure/Src/LEDController.cpp#L91) (or [here](https://github.com/HannesGitH/SWP_Telematik/blob/1c406a1ce3bcbf788c1bdd2144e6bac992a5328a/Demonstrator/Secure/Src/main.c#L126))</sup></sub>
 9. connect the power supply last
     - Everything on your own responsibility, the 12V after the power supply are normally harmless for humans (but for the board it is).
-10. now the whole band should change between blue and green ^^
+10. now the whole strip should change between blue and green ^^
     - If not see [TroubleShooting-Guide](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F) to find out
 
 ### Different Configs
+To Flash the withoutTZ Project, you need to disable TZ
 11. to disable TrustZone open the CubeProgrammer
 12. set here under OB (option-bytes) TZEN (**T**rust**Z**one-**En**abled) to 0 or 1 (Never 2!)
 13. at TZEN=0 now also the red LEDs should shine
