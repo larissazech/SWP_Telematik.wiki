@@ -12,4 +12,10 @@ Dabei empfiehlt es sich vorerst das Ergebnis anzuschauen und dann mit dem Gettin
 
 Falls dabei (oder im späteren Verlauf) Probleme oder Fragen auftreten, steht der Troubleshooting Guide zur Verfügung.
 
+Entscheidet ihr euch weitere Hardware zu verwenden so schaut im HAL-wiki nach. 
+Ebenfalls interessant, wenn weitere Erklärung gewünscht ist, ist die Seite über FreeRTOS, das betriebssystem, welches innerhalb unseres Projektes auf dem Board läuft.
+
+## Branches und Aufbau 
+Unser momentaner  
+
 
