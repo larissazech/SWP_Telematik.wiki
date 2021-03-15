@@ -50,7 +50,7 @@
 ### More _PEPP_ by more LEDs
 7. disconnect device (and power supply!) from power supply
 8. wire like this:
-    - <img src="/HannesGitH/SWP_Telematik/blob/static/assets/img/schematic/scheman_labeled.jpg" alt="schaltplan" height="500" />
+    - <img src="/HannesGitH/SWP_Telematik/blob/static/assets/img/schaltplan/schaltplan_beschriftet.jpg" alt="schaltplan" height="500" />
     - <sub><sup>The data and clock pin, can also be chosen differently, but would then have to be adjusted [here](https://github.com/HannesGitH/SWP_Telematik/blob/1c406a1ce3bcbf788c1bdd2144e6bac992a5328a/Demonstrator/Secure/Src/LEDController.cpp#L91) (or [here](https://github.com/HannesGitH/SWP_Telematik/blob/1c406a1ce3bcbf788c1bdd2144e6bac992a5328a/Demonstrator/Secure/Src/main.c#L126))</sup></sub>
 9. connect the power supply last
     - Everything on your own responsibility, the 12V after the power supply are normally harmless for humans (but for the board it is).
@@ -69,5 +69,3 @@ If you are interested to take over not only the code via a fork, but the whole p
 
 # Further
 If you have any further problems or questions, please check our [Troubleshooting-Guide](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F).
-
-Translated with www.DeepL.com/Translator (free version)
