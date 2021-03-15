@@ -5,7 +5,6 @@
 ### Help
 - [Startup](/HannesGitH/SWP_Telematik/wiki/getting_started)
 - [TroubleShoot](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F)
-- [About this Repository](Git-Guide)
 
 ### Doku
 - [Ergebnis](/HannesGitH/SWP_Telematik/wiki/Projektergebnis)
