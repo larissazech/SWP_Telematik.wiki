@@ -6,20 +6,20 @@ As with any other IDE, the STM32CubeIDE faciciltates the developement of Program
 
 ## Pictures
 
-<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Overall_View.png" height="500" />
-Figure 1: General Overview
+<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Overall_View.png" height="500" />  
+Figure 1: General Overview  
 
-<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Import_New_File.png" height="500" />
-Figure 2: Import projects and create new files
+<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Import_New_File.png" height="500" />  
+Figure 2: Import projects and create new files  
 
-<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Link_Files.png" height="500"/>
-Figure 3: How to link files
+<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Link_Files.png" height="500"/>  
+Figure 3: How to link files  
 
-<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Adding_Headers.png" height="500" />
-Figure 4: Adding Headers to the IDE
+<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Adding_Headers.png" height="500" />  
+Figure 4: Adding Headers to the IDE  
 
-<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Debugger.png" height="500" />
-Figure 5: Debugger view
+<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Debugger.png" height="500" />  
+Figure 5: Debugger view  
 
 ## Import a project
 
