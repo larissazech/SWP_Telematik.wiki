@@ -2,7 +2,11 @@
 
 ## About the IDE
 
-As with any other IDE, the STM32CubeIDE faciciltates the developement of Programs. It features tools for debugging, a menu in which you can import example projects, an ioc-file for code generation and many other things. We will present you some features that you need to work on your own project. Please note that there are already some features described in the getting started guide. Here you can find some advanced descriptions
+As with any other IDE, the STM32CubeIDE faciciltates the developement of Programs. It features tools for debugging, a menu in which you can import example projects, an ioc-file for code generation and many other things. We will present you some features that you need to work on your own project. Please note that there are already some features described in the getting started guide. Here you can find some advanced descriptions as well as some pictures showing important locations.
+
+## Pictures
+
+<img src="/HannesGitH/SWP_Telematik/tree/static/assets/img/Doku-Bilder/overall view.png" height="500" />
 
 ## Import a project
 
