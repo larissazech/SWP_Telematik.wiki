@@ -28,13 +28,13 @@ Figure 5: Debugger view
 
 ## Import a project
 
-Once you launch the STM32CubeIDE you can import new projects. First locate the column on the lefthand above which "Project Explorer" is written. Rightclick on any free space and choose import. The most used options for us were "General > Exisitng Projects into Workspace" or "General > Import STM32Cube Example"
+Once you launch the STM32CubeIDE you can import new projects. First locate the column on the lefthand above which "Project Explorer" is written (see Figure 1). Rightclick on any free space and choose import (see Figure 2). The most used options for us were "General > Exisitng Projects into Workspace" or "General > Import STM32Cube Example"
 * If you import an existing project navigate to the folder which includes the .project file. If there are nested projects choose the folder with the top-level .project-file.
 * If you import an example choose the board you are using (in our case the NUCLEO-L552ZE-Q). Please note that there is a rider named "Example" which contains some porjects that can be reused. We used FreeRTOS_SecureIOToggle_TustZone, which might be easier to start with than with our project. Afterwards you can choose whether TrustZone should be enabled and if you would like to configure the PINs with their default configuration.
 
 ## Build and Launch a project
 
-To build your project, choose the project click on the arrow next to the hammer, choose your build configuration and then click the hammer. Once the project is build, you may run or debug the project, according to the build configuration.
+To build your project, choose the project click on the arrow next to the hammer (see Figure 1), choose your build configuration (debug or release) and then click the hammer. Once the project is build, you may run or debug the project, according to the build configuration (see Figure 1 the bug and the play button).
 If you run a project which contains other projects (such as the FreeRTOS_SecureIOToggle_TrustZone), you must consider the dependencies. If you import examples there is a readme specifiying the details on how to build and launch. Otherwise the following instructions should build and flash every project correctly:
 1. Select the Project containing the Secure.elf
 2. At the top of the CubeIDE, click the arrow next to the Debug- or Run-Icon > Configurations, click on the Startup Rider > add xxxx/NonSecure.elf
@@ -45,7 +45,7 @@ If you run a project which contains other projects (such as the FreeRTOS_SecureI
 
 ## Configure the .ioc file
 
-The STM32CubeIDE offers automatic code generation, which can be used by configuring the .ioc-File. What needs to be considered when generating code depends - of course - on the application that is developed, so we can't tell you what you exactly have to do, but we will explain you how we configured the .ioc-file to use FreeRTOS on the one hand and to enable interrupts on the other hand.
+The STM32CubeIDE offers automatic code generation, which can be used by configuring the .ioc-File (Figure 1 under the project explorer). What needs to be considered when generating code depends - of course - on the application that is developed, so we can't tell you what you exactly have to do, but we will explain you how we configured the .ioc-file to use FreeRTOS on the one hand and to enable interrupts on the other hand.
 After changes have been made to the .ioc-file save it and the code generation should start.
 
 ### Enable FreeRTOS
