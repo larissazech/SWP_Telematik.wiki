@@ -6,7 +6,6 @@ As with any other IDE, the STM32CubeIDE faciciltates the developement of Program
 
 ## Pictures
 
-![overview](/HannesGitH/SWP_Telematik/raw/static/assets/img/Doku-Bilder/Overall_View.png)
 <img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Overall_View.png" height="500" />
 
 ## Import a project
