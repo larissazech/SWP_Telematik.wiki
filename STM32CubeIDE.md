@@ -55,12 +55,13 @@ A more extensive description and other things you should consider can be found i
 
 ### Enable Interrupts
 
+On the right hand side of the first figure is the perspective shown corresponding to the .ioc file. The most things described below can be seen there.  
 Before you can enable Interrupts you have to configure the coresponding pin to generate Interrupts. To do so, choose the pin in the picture on the right hand side and in the dropdown menu choose GPIO_EXTIXX. In our case we wanted the user Button to generate interrupts. We searched in the documentation for the coressponding pin (PC13) and choose in the menu GPIO_EXTI13.
 Now, open the System Core dropdown menu on the lefthand side of the GUI, there select GPIO, search for the pin you have configured beforehand, select it and assign the pin a context (secure or nonsecure). We didn't need to change anything about the GPIO mode, but you might do so. In a last step choose the rider NVIC in the GPIO-view and enable Interrupts. Once you auto-generate code there should be a designated code segment in the stm32l5xx_it.c file in which you may write your interrupt handling.
 
 ## Add custom files
 
-If you need to add files manually to the project, you should use already used directories in which source-code already exists. That way you avoid the most problems arising with the IDE not finding your file. If, on the other hand, you want to use an external library that you want to add manually, you need to add the paths to the to the project. You do so by right clicking on the blue project file in the IDE > Properties > C/C++ General > Paths and Symbols, there you can add header files that are needed. To link files within your project you may right-click on the folder that you want your link to be placed > new > File > Advanced, there check the box "Link to file in the file systems" and search for the file or folder you want to create the link for.  
+If you need to add files manually to the project, you should use already used directories in which source-code already exists. That way you avoid the most problems arising with the IDE not finding your file. If, on the other hand, you want to use an external library that you want to add manually, you need to add the paths to the to the project. You do so by right clicking on the blue project file in the IDE > Properties > C/C++ General > Paths and Symbols (see Figure 4), there you can add header files that are needed. To link files within your project you may right-click on the folder that you want your link to be placed > new > File > Advanced, there check the box "Link to file in the file systems" and search for the file or folder you want to create the link for (see Figure 3).  
 Please note that the option to link files can be applied for header-files as well as for source-code. The option to name the IDE new paths are only working for header files.
 
 ## Usage of NonSecure Callable functions
