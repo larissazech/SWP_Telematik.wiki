@@ -60,7 +60,7 @@
 ### Different Configs
 To Flash the withoutTZ Project, you need to disable TZ  
 11. to disable TrustZone open the CubeProgrammer  
-12. set here under OB (option-bytes) TZEN (**R**ead **O**ut **P**rotection) to 0 or 1 (Never 2!)  
+12. set here under OB (option-bytes) RDP (**R**ead **O**ut **P**rotection) to 0 or 1 (Never 2!)  
 13. at TZEN=0 now also the red LEDs should shine  
 
 # Take over
