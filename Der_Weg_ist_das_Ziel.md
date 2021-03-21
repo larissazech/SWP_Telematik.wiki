@@ -1,15 +1,15 @@
-# Was wir getan haben 
-1. Das [Vorgängerprojekt](https://github.com/KurfuerstPilz/Softwareprojekt) installiert und zu laufen gebracht
-2. Wir hatten vor eine [Sicherheitslücke](https://www.cvedetails.com/cve/CVE-2018-16526/) in FreeRTOS auszunutzen, das hat allerdings bedauerlicherweise nicht geklappt da wir es nicht geschafft haben Ethernet auf das Board zu bekommen.
-3. Deshalb haben wir uns entschieden das GPIO des Boards als sicher zu definieren um den GTZC zu demonstrieren, an das GPIO haben wir dann einen RGB-Streifen angeschlossen
+# What we had done  
+1. The former [project](https://github.com/KurfuerstPilz/Softwareprojekt) installed and made it run  
+2. We planned to exploit a [Security Flaw](https://www.cvedetails.com/cve/CVE-2018-16526/) in FreeRTOS, but this plan failed as we were unable to add ethernet to the board.
+3. Therefore we decided to demonstrate the GTZC by marking the GPIO of the board as secure. Furthermore, we connected a RGB-Strip to the board.
 
-Ein paar [Slides](https://docs.google.com/presentation/d/1LUf41z5ajwMbtkOwPWivlnI3oavGpyId7h0FDkdU_9U/edit?usp=sharing) dazu existieren auch.
+A few [Slides](https://docs.google.com/presentation/d/1LUf41z5ajwMbtkOwPWivlnI3oavGpyId7h0FDkdU_9U/edit?usp=sharing) documenting what we described above.
 
-### Unsere Issues
-Falls ihr Github nicht gut kennt, findet ihr all die Aufgaben die noch zu lösen sind [hier](https://github.com/HannesGitH/SWP_Telematik/issues).
-Und alle, die uns über den Weg liefen, wir aber schon erledigt haben [hier](https://github.com/HannesGitH/SWP_Telematik/issues?q=is%3Aissue+is%3Aclosed).
+### Our Issues
+In case you don't know Github that well, [here](https://github.com/HannesGitH/SWP_Telematik/issues) are all tasks that need to be done.
+Tasks we encountered but are solved can be found [here](https://github.com/HannesGitH/SWP_Telematik/issues?q=is%3Aissue+is%3Aclosed).
 
-Eine bessere [Übersicht](https://github.com/HannesGitH/SWP_Telematik/projects/1) gibt es aber auch.
+A better [summary](https://github.com/HannesGitH/SWP_Telematik/projects/1) can also be found here.
 
-#### Probleme
-[Probleme](https://github.com/HannesGitH/SWP_Telematik/issues?q=is%3Aissue+label%3Atrouble+) hatten wir auch einige überwältigt, falls ihr neue habt schaut doch mal in den [Trouble-Shooting-Guide](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F)
+#### Problems
+We also faced some [Problems](https://github.com/HannesGitH/SWP_Telematik/issues?q=is%3Aissue+label%3Atrouble+) and solved them. If you have problems as well, look at the [Trouble-Shooting-Guide](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F)
