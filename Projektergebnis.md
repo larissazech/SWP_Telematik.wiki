@@ -1,23 +1,23 @@
 ## [Getting Started](/HannesGitH/SWP_Telematik/wiki/getting_started)
-Falls es dabei, oder kurz danach noch Probleme gibt, schaut im [Trouble-Shooting-Guide](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F)
+If you still have problemes after reading that, take a look at the [Trouble-Shooting-Guide](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F)
 
-## Projekt
-Die Idee war es, einen Demonstrator zu bauen, der eines der PSA-Features Demonstriert, zu Auswahl standen die IDAU/SAU oder der GTZC. 
-Die Grundidee, auf der die HArdwaresicherheit hier basiert ist eine klare Trennung von Secure (S) und Non-Secure (NS) (siehe [Docs](https://www.st.com/resource/en/application_note/dm00625692-stm32l5-series-trustzone-features-stmicroelectronics.pdf), Abschnitt 5.2)
-So können als Secure markierte Bereiche nicht aus dem Non-Secure bereich verwendet werden.
+## Project
+We wanted to build a demonstrator that shows a feature from the PSA. Wehad the choice between the IDAU/SAU or the GTZC.  
+The security of the hardware is based on the separation of Secure- (S) and Non-Secure (NS) areas. (see also [Docs](https://www.st.com/resource/en/application_note/dm00625692-stm32l5-series-trustzone-features-stmicroelectronics.pdf), section 5.2)
+Functions and data from the secure area cannot be used by functions of the Non-Secure sections (at least not ad hoc).
 
-Wir haben uns vorerst für den GTZC, also den **G**lobal-**T**rust**Z**one-**C**ontroller entschieden. <sub><sup>(die Entscheidungen dazu können unter #60, aber auch #54, #70, #65, #35,#36, #57 nachvollzogen werden)</sup></sub> 
-Der GTZC kümmert sich um die Teilung des GPIOs zwischen Non-Secure und Secure.
+We have chosen for now the GTZC (**G**lobal-**T**rust**Z**one-**C**ontroller). <sub><sup>(the decision can be tracked in #60, but also in #54, #70, #65, #35,#36, #57)</sup></sub> 
+The GTZC is concerned with the separation of the GPIO between Non-Secure and Secure.
 
-Das Projekt lässt sich grob in 2 Teile teilen:
+The project can roughly be divided in two pieces:
 
 ### LED Control
-Auf dem Board selber existieren 3 LEDs, je eine für jede Farbdimension.
-Hinzu kommt aber noch der vom p9813 gesteuerte 12v RGB Streifen (siehe [Startup#LEDs](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#mehr-pepp-durch-mehr-leds)).
-Dieser wird mithilfe des [P9813Controller](https://github.com/HannesGitH/SWP_Telematik/blob/dev/Demonstrator/Secure/Src/p9813Controller.cpp)s gesteuert.
-Beide Varianten wurden in dem [LEDController](https://github.com/HannesGitH/SWP_Telematik/blob/dev/Demonstrator/Secure/Src/LEDController.cpp) zusammengefasst. Dieser kann nun in einem Projekt ohne TZ von überall verwendet werden. Ist TZ aktiviert, so können nur die Funktionen, die über [Secure, NonSecureCallable](https://github.com/HannesGitH/SWP_Telematik/blob/dev/Demonstrator/Secure_nsclib/secure_nsc.h) (markiert durch `secureportNON_SECURE_CALLABLE`) freigegeben sind, aufgerufen werden. Ein direktes Verwenden der GPIO-Pins aus NS wird durch den GTZC verhindert, Da diese bei Initialisierung des LEDControllers als Secure definiert werden.
+There are 3 LED's present on the board, each for one color dimension.  
+Additionally, there is a 12v RGB strip controlled by the p9813. (see also [Startup#LEDs](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#mehr-pepp-durch-mehr-leds)).
+The strip is controlled by the [P9813Controller](https://github.com/HannesGitH/SWP_Telematik/blob/dev/Demonstrator/Secure/Src/p9813Controller.cpp).
+Both variants were summarized in the [LEDController](https://github.com/HannesGitH/SWP_Telematik/blob/dev/Demonstrator/Secure/Src/LEDController.cpp). This controller can only be used everywhere, if TZ is disabled. If TZ is enabled, only the functions reachable from [Secure and NonSecureCallable](https://github.com/HannesGitH/SWP_Telematik/blob/dev/Demonstrator/Secure_nsclib/secure_nsc.h) (marked through `secureportNON_SECURE_CALLABLE`) can be called. The GPIO Pins cannot be used directly from NS, as the pins are marked as secure during initialization (therfore, the GTZC blocks the usage).
 
-### Threads, Angriff und Interrupts
+### Threads, Attack and Interrupts
 
 In order to design the demonstrator more interactive we chose to create the attack after the user pushed the blue USER button. We explained how to enable interrupts in the section about [STM32CubeIDE](https://github.com/HannesGitH/SWP_Telematik/wiki/STM32CubeIDE). Besides enabling the interrupt and disable some features of CMSIS (see section about [FreeRTOS](https://github.com/HannesGitH/SWP_Telematik/wiki/FreeRTOS), "Creation of Tasks") we manually created a thread. This Thread was handwritten, as auto-generated threads are created before the Scheduler of FreeRTOS starts.
 This thread tries to toggle the leds which are marked marked as secure (see above) via a nonsecure function (BSP_LED_Toggle which mainly controls HAL_GPIO_TogglePin).
