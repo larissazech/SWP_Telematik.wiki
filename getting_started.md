@@ -58,10 +58,10 @@
     - If not see [TroubleShooting-Guide](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F) to find out
 
 ### Different Configs
-To Flash the withoutTZ Project, you need to disable TZ
-11. to disable TrustZone open the CubeProgrammer
-12. set here under OB (option-bytes) TZEN (**T**rust**Z**one-**En**abled) to 0 or 1 (Never 2!)
-13. at TZEN=0 now also the red LEDs should shine
+To Flash the withoutTZ Project, you need to disable TZ  
+11. to disable TrustZone open the CubeProgrammer  
+12. set here under OB (option-bytes) TZEN (**R**ead **O**ut **P**rotection) to 0 or 1 (Never 2!)  
+13. at TZEN=0 now also the red LEDs should shine  
 
 # Take over
 If you are interested to take over not only the code via a fork, but the whole project, including Kanban-[Board](https://github.com/HannesGitH/SWP_Telematik/projects/1), Issues, Wiki and everything else, please let me know (at hanneh00@ unsere-uni-standart-addresse), then I can make you the new maintainer/owner of this repo :)
