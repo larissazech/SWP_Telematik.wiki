@@ -67,5 +67,5 @@ To Flash the withoutTZ Project, you need to disable TZ
 If you are interested to take over not only the code via a fork, but the whole project, including Kanban-[Board](https://github.com/HannesGitH/SWP_Telematik/projects/1), Issues, Wiki and everything else, please let me know (at hanneh00@ unsere-uni-standart-addresse), then I can make you the new maintainer/owner of this repo :)
 
 
-# Further
+# Problems?
 If you have any further problems or questions, please check our [Troubleshooting-Guide](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F).
