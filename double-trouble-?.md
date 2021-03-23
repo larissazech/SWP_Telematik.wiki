@@ -33,7 +33,7 @@ make sure that you open the link sent to you via eMail in the same browser insta
 - Make sure that if new files are added, they are specified with relative paths (there should be no C:/ or similar in the .project file, only things like $%7BPARENT-2-PROJECT_LOC%7D/)
 
 ### "undefined reference to `Secure[...]"
-- first build secure then build non-secure, see [crowbar](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F/#buildprobleme)
+- first build secure then build non-secure, see [crowbar](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F#crowbars)
 </details>
 
 
