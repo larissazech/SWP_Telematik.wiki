@@ -63,9 +63,6 @@ To Flash the withoutTZ Project, you need to disable TZ
 12. set here under OB (option-bytes) RDP (**R**ead **O**ut **P**rotection) to 0.5 or 1 (Never 2!)  
 13. at TZEN=0 now also the red LEDs should shine  
 
-# Take over
-If you are interested to take over not only the code via a fork, but the whole project, including Kanban-[Board](https://github.com/HannesGitH/SWP_Telematik/projects/1), Issues, Wiki and everything else, please let me know (at hanneh00@ unsere-uni-standart-addresse), then I can make you the new maintainer/owner of this repo :)
-
 
 # Problems?
 If you have any further problems or questions, please check our [Troubleshooting-Guide](https://github.com/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F).
