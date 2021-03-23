@@ -1,7 +1,7 @@
 [other](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#%C3%9Cbernahme)
 # Startup of the project
-- [hardware/software](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#ben%C3%B6tigte-hard--software)
-- [first run](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#erstes-ausf%C3%BChren)
+- [hardware/software](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#Needed hardware/software)
+- [first run](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#First run)
 
 ## Needed hardware/software
 ### Needed indeed
