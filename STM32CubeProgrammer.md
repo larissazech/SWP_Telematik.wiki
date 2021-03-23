@@ -2,7 +2,7 @@
 
 ## About the CubeProgrammer
 
-The CubeProgrammer is a GUI for a CLI delivered with the STM32CubeIDE. As such the STM32CubeProgrammer is completely optional for the project. Nonetheless, we have discovered that there might arise some issues with the CLI that we couldn't pin to a certain cause. Therefore we recommend the usage of the STM32CubeProgrammer and the below described features. *We strongly recommend to check out the getting started guide or the warning section before you change any settings in the CubeProgrammer*
+The CubeProgrammer is a GUI for a CLI delivered with the STM32CubeIDE. As such the STM32CubeProgrammer is completely optional for the project. Nonetheless, we have discovered that there might arise some issues with the CLI that we couldn't pin to a certain cause. Therefore we recommend the usage of the STM32CubeProgrammer and the below described features. **We strongly recommend to check out the getting started guide or the warning section before you change any settings in the CubeProgrammer**
 
 ## Warnings about using Read out Protection (RDP) and TrustZone (TZ)
 Please note these warnings before you start configuring your board
