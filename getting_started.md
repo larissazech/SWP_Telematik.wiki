@@ -16,7 +16,7 @@
 ##### Hard (to use LED strips)
 - RGB LED strips (non addressable, common plus), 12v (maximum 8m)
 - Appropriate power supply (12v DC, >6A)
-- LED controller based on the P9813: [hier](https://www.aliexpress.com/item/32830690283.html?spm=a2g0s.9042311.0.0.27424c4d2ZuiRu)
+- LED controller based on the P9813: [here](https://www.aliexpress.com/item/32830690283.html?spm=a2g0s.9042311.0.0.27424c4d2ZuiRu)
     - <sub><sup>Other controllers based on the P9813 also work, but then you have to pay attention to the voltage and current of the LEDS and the power supply.
 - 4 Male-Male Jumper-wires
 - Connection between controller and LED strip
