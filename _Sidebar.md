@@ -7,8 +7,8 @@
 - [TroubleShoot](/HannesGitH/SWP_Telematik/wiki/double-trouble-%3F)
 
 ### Doku
-- [Result](/HannesGitH/SWP_Telematik/wiki/Projektergebnis)
-- [dis is da way](/HannesGitH/SWP_Telematik/wiki/Der_Weg_ist_das_Ziel)
+- [Result](/HannesGitH/SWP_Telematik/wiki/Result)
+- [dis is da way](/HannesGitH/SWP_Telematik/wiki/dis-is-da-way)
 
 ### Tools
 - [STM32CubeIDE](/HannesGitH/SWP_Telematik/wiki/STM32CubeIDE)
