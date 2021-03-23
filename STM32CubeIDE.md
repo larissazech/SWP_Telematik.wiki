@@ -77,7 +77,7 @@ After that the header file with the defined function must be included. It doesn'
 
 ### Example
 
-<img src="https://raw.githubusercontent.com/HannesGitH/SWP_Telematik/static/assets/img/Doku-Bilder/Debugger.png" height="500" />  
+<img src="https://raw.githubusercontent.com/larissazech/SWP_Telematik/static/assets/img/Doku-Bilder/Call_Chain_NSC.png" height="500" />  
 
 Figure 6: Call chain of a NSC-Function  
 
