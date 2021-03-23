@@ -13,7 +13,7 @@ The project can roughly be divided in two pieces:
 
 ### LED Control
 There are 3 LED's present on the board, each for one color dimension.  
-Additionally, there is a 12v RGB strip controlled by the p9813. (see also [Startup#LEDs](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#mehr-pepp-durch-mehr-leds)).
+Additionally, there is a 12v RGB strip controlled by the p9813. (see also [Startup#LEDs](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#more-pepp-by-more-leds)).
 The strip is controlled by the [P9813Controller](https://github.com/HannesGitH/SWP_Telematik/blob/dev/Demonstrator/Secure/Src/p9813Controller.cpp).
 Both variants were summarized in the [LEDController](https://github.com/HannesGitH/SWP_Telematik/blob/dev/Demonstrator/Secure/Src/LEDController.cpp). This controller can only be used everywhere, if TZ is disabled. If TZ is enabled, only the functions reachable from [Secure and NonSecureCallable](https://github.com/HannesGitH/SWP_Telematik/blob/dev/Demonstrator/Secure_nsclib/secure_nsc.h) (marked through `secureportNON_SECURE_CALLABLE`) can be called. The GPIO Pins cannot be used directly from NS, as the pins are marked as secure during initialization (therfore, the GTZC blocks the usage).
 
