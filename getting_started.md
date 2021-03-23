@@ -1,4 +1,4 @@
-[other](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#%C3%9Cbernahme)
+[other](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#take-over)
 # Startup of the project
 - [hardware/software](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#needed-hardwaresoftware)
 - [first run](https://github.com/HannesGitH/SWP_Telematik/wiki/getting_started#first-run)
